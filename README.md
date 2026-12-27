@@ -2,7 +2,7 @@
 
 An analysis of 2,000 orders (2023 to 2025) to find where revenue and profit come from, using Excel, SQL, Python and Power BI.
 
-![E-Commerce Dashboard](Screenshots/ECommerce_Dashboard.png)
+![E-Commerce Dashboard](Screenshot/E-Commerce_Dashboard.png)
 
 ## Business questions
 
@@ -57,7 +57,7 @@ The dataset does not name a currency.
 | `SQL` | `database_setup.sql`, `data_cleaning.sql`, `business_analysis.sql` (run in this order) |
 | `Python` | Notebook and requirements |
 | `PowerBI` | Dashboard file |
-| `Screenshots` | Dashboard and Excel images |
+| `Screenshot` | Dashboard and Excel images |
 
 ## Author
 
